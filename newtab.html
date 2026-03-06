@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Productivity Dashboard</title>
+
+<style>
+
+body{
+font-family: Arial;
+padding:40px;
+background:#f5f5f5;
+}
+
+h1{
+margin-bottom:30px;
+}
+
+.container{
+display:flex;
+gap:40px;
+}
+
+.widget{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+width:300px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Productivity Dashboard</h1>
+
+<div class="container">
+
+<div class="widget">
+
+<h3>Your Notes</h3>
+
+<div data-testid="widget-notes"></div>
+
+</div>
+
+
+<div class="widget">
+
+<h3>Saved Sessions</h3>
+
+<ul data-testid="widget-sessions"></ul>
+
+</div>
+
+</div>
+
+<script src="newtab.js"></script>
+
+</body>
+</html>

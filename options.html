@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Productivity Suite Settings</title>
+
+<style>
+
+body{
+font-family: Arial;
+padding:20px;
+}
+
+input{
+padding:6px;
+width:250px;
+}
+
+button{
+padding:6px;
+margin-left:5px;
+cursor:pointer;
+}
+
+ul{
+margin-top:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Website Blocker Settings</h2>
+
+<input 
+data-testid="block-hostname-input"
+placeholder="Enter hostname (example.com)"
+>
+
+<button data-testid="add-block-btn">
+Add to Blocklist
+</button>
+
+<h3>Blocked Sites</h3>
+
+<ul data-testid="blocked-sites-list"></ul>
+
+<br>
+
+<button data-testid="export-data-btn">
+Export All Data
+</button>
+<script src="options.js"></script>
+</body>
+</html>
